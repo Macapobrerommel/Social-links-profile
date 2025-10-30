@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+}
+header{
+    padding: 4em 0;
+    background: hsl(0, 0%, 8%);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.container{
+    width: 50%;
+    margin: 0 auto;
+    padding: 3em;
+    border-radius: 20px;
+    text-align: center;
+    background: hsl(0, 0%, 12%);
+    color: hsl(0, 0%, 100%);
+    max-width: 1440px;
+}
+img{
+    border-radius: 50%;
+    width: 30%;
+    margin-bottom: 1em;
+}
+.add{
+    color: hsl(75, 94%, 57%);
+    margin: 0;
+}
+.container h5{
+    color: hsl(75, 94%, 57%);
+    margin-top: 1em;
+}
+.container p{
+    margin: 1.5em 0;
+    font-size: 14px;
+    font-weight: 400;
+}
+a{
+    text-decoration: none;
+    padding: 1em 2em;
+    
+    width: 100%;
+    /* margin-bottom: 1em; */
+    background: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    font-weight: 600;
+}
+a + a {
+    margin-top: 1em;
+}
+a:hover{
+    background: #fff;
+    color: hsl(0, 0%, 8%);
+}
+.row{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}   
+@media (max-width: 800px){
+    .container{
+        width: 60%;
+        padding: 2em;
+    }
+}
+@media (max-width: 500px) {
+    .container{
+        width: 80%;
+        padding: 1.5em;
+    }
+    container p{
+        font-size: 1rem;
+    }
+}
+@media (max-width:300px){
+    .container{
+        width: 90%;
+    }
+    
+}
